@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Grupo INBOND | Operador Logístico Integral</title>
+<meta name="description" content="Operador logístico integral para empresas: logística internacional, importación, almacenamiento, cadena de frío, fulfillment y distribución nacional.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#092859;--navy2:#061b3e;--blue:#2f6fe5;--ice:#f4f7fb;--text:#425066;--line:#e5eaf1;--white:#fff}
+*{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;font-family:Montserrat,Arial,sans-serif;color:var(--text);background:white}
+a{text-decoration:none;color:inherit} img{display:block;max-width:100%} .container{width:min(1180px,calc(100% - 40px));margin:auto}
+.top{background:var(--navy2);color:#d7e2f7;font-size:12px} .top .container{display:flex;justify-content:flex-end;gap:24px;padding:9px 0}
+header{position:sticky;top:0;z-index:50;background:rgba(9,40,89,.98);color:#fff;box-shadow:0 8px 26px rgba(0,0,0,.15)}
+.nav{display:flex;justify-content:space-between;align-items:center;padding:10px 0} .brand{display:flex;align-items:center;gap:10px;min-width:340px}.brand-logo{height:74px;width:auto;max-width:390px;object-fit:contain;display:block} .brand strong{font-size:23px;letter-spacing:.03em} .brand span{font-size:9px;display:block;opacity:.75}
+.logo-mark{width:37px;height:37px;border:3px solid white;border-radius:9px;position:relative;transform:rotate(30deg)} .logo-mark:before,.logo-mark:after{content:"";position:absolute;background:#71a6ff} .logo-mark:before{width:3px;height:100%;left:50%;top:0} .logo-mark:after{height:3px;width:100%;left:0;top:50%}
+nav{display:flex;gap:26px;font-size:12px;font-weight:700} nav a{opacity:.86} nav a:hover{opacity:1}
+.hero{background:linear-gradient(90deg,#fff 0%,#fff 43%,rgba(255,255,255,.94) 52%,rgba(255,255,255,.16) 74%),url('https://images.pexels.com/photos/30115463/pexels-photo-30115463.jpeg?auto=compress&cs=tinysrgb&w=2400') right center/62% 100% no-repeat;min-height:610px}
+.hero .container{display:flex;align-items:center;min-height:610px} .hero-copy{width:58%;padding:70px 0}
+.kicker{color:var(--blue);font-size:12px;font-weight:800;letter-spacing:.08em} h1{font-size:clamp(42px,5.5vw,70px);line-height:.98;margin:15px 0 20px;color:var(--navy2);letter-spacing:-.045em} h1 span{color:var(--blue)}
+.hero p{font-size:17px;line-height:1.7;max-width:630px} .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.btn{padding:14px 22px;border-radius:8px;font-weight:800;font-size:12px;display:inline-flex;align-items:center;justify-content:center} .primary{background:var(--navy);color:white} .outline{border:1px solid var(--navy);color:var(--navy);background:white}
+.stats{margin-top:-44px;position:relative;z-index:5} .stats-box{background:white;border-radius:14px;box-shadow:0 20px 45px rgba(7,27,62,.14);display:grid;grid-template-columns:repeat(5,1fr);overflow:hidden}
+.stat{padding:24px 18px;text-align:center;border-right:1px solid var(--line)} .stat:last-child{border:0} .stat b{display:block;color:var(--navy);font-size:24px} .stat span{font-size:11px;color:#667085}
+section{padding:82px 0} .head{text-align:center;max-width:760px;margin:0 auto 42px} .head small{color:var(--blue);font-weight:800;letter-spacing:.08em} .head h2{font-size:36px;color:var(--navy2);margin:9px 0 14px} .head p{line-height:1.7;color:#667085}
+.services{display:grid;grid-template-columns:repeat(3,1fr);gap:18px} .service{border:1px solid var(--line);border-radius:15px;overflow:hidden;background:white;transition:.25s} .service:hover{transform:translateY(-4px);box-shadow:0 18px 36px rgba(10,35,75,.10)} .service img{width:100%;height:185px;object-fit:cover;object-position:center;image-rendering:auto} .service div{padding:22px} .service h3{font-size:14px;color:var(--navy);margin:0 0 8px} .service p{font-size:12px;line-height:1.6;color:#667085;margin:0}
+.band{background:var(--ice)} .infra{display:grid;grid-template-columns:.9fr 1.1fr;gap:42px;align-items:center} .infra h2,.cold h2,.contact h2{font-size:38px;line-height:1.08;color:var(--navy2);margin:10px 0 18px} .infra p,.cold p,.contact p{line-height:1.75;color:#667085}
+.gallery{display:grid;grid-template-columns:1fr 1fr;gap:12px} .gallery img{width:100%;height:350px;object-fit:cover;object-position:center;border-radius:15px;box-shadow:0 18px 40px rgba(0,0,0,.10);image-rendering:auto}
+.cold{display:grid;grid-template-columns:1fr 1fr;gap:42px;align-items:center} .coldpics{display:grid;grid-template-columns:1fr 1fr;gap:12px} .coldpics img{width:100%;height:375px;object-fit:cover;object-position:center;border-radius:15px;image-rendering:auto}.coldpics-single{display:block}.coldpics-single img{height:430px;width:100%;object-fit:cover}
+.flow{background:var(--navy2);color:white} .flow .head h2,.flow .head p{color:white} .flow .head p{opacity:.72} .flow-row{display:grid;grid-template-columns:repeat(7,1fr);gap:10px;align-items:start} .step{text-align:center} .step i{width:54px;height:54px;border-radius:50%;background:white;color:var(--navy);display:grid;place-items:center;margin:auto;font-style:normal;font-size:22px} .step b{display:block;margin-top:11px;font-size:11px} .step span{font-size:10px;opacity:.65}
+.why{display:grid;grid-template-columns:repeat(4,1fr);gap:14px} .why div{border:1px solid var(--line);border-radius:13px;padding:24px} .why b{display:block;color:var(--navy);font-size:13px;margin-bottom:7px} .why span{font-size:12px;line-height:1.6;color:#667085}
+
+.faq-wrap{max-width:900px;margin:auto}
+.faq-item{border:1px solid var(--line);border-radius:12px;margin-bottom:12px;background:#fff;overflow:hidden}
+.faq-q{width:100%;background:#fff;border:0;padding:20px 22px;text-align:left;font:inherit;font-size:13px;font-weight:700;color:var(--navy);display:flex;align-items:center;justify-content:space-between;cursor:pointer}
+.faq-q svg{width:18px;height:18px;flex:0 0 auto;transition:.2s}
+.faq-item.open .faq-q svg{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 22px 20px;font-size:12px;line-height:1.7;color:#667085}
+.faq-item.open .faq-a{display:block}
+
+.contact-wrap{display:grid;grid-template-columns:.82fr 1.18fr;gap:40px;align-items:stretch} .contact-card{background:var(--ice);padding:30px;border-radius:16px} .contact-photo{border-radius:16px;overflow:hidden;min-height:460px;background:url('images/embedded-1.jpg') center/cover no-repeat;position:relative} .contact-photo:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(6,27,62,.55),rgba(6,27,62,.08) 55%,rgba(6,27,62,.02))} .contact-photo .caption{position:absolute;left:26px;bottom:26px;color:white;z-index:2;max-width:360px} .contact-photo b{font-size:20px} .contact-photo span{display:block;font-size:12px;margin-top:5px;opacity:.9}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:12px} label{display:block;font-size:10px;font-weight:700;color:#667085;margin-bottom:6px} input,select,textarea{width:100%;border:1px solid #d7dde7;border-radius:8px;padding:12px;font:inherit;font-size:12px;background:white} textarea{min-height:108px} .full{grid-column:1/-1} button{border:0;cursor:pointer;width:100%}
+footer{background:#051934;color:#c7d2e5;padding:34px 0;font-size:11px} footer .container{display:flex;justify-content:space-between;gap:20px;align-items:center}
+.whatsapp{position:fixed;right:22px;bottom:22px;width:58px;height:58px;border-radius:50%;background:var(--navy);color:white;display:grid;place-items:center;z-index:60;box-shadow:0 12px 28px rgba(0,0,0,.22);border:1px solid rgba(255,255,255,.16);transition:.2s}.whatsapp:hover{transform:translateY(-2px);background:var(--blue)}
+@media(max-width:900px){nav{display:none} .hero{background:linear-gradient(rgba(255,255,255,.90),rgba(255,255,255,.94)),url('https://images.pexels.com/photos/30115463/pexels-photo-30115463.jpeg?auto=compress&cs=tinysrgb&w=2400') center/cover no-repeat} .hero-copy{width:100%} .stats-box{grid-template-columns:repeat(2,1fr)} .services{grid-template-columns:1fr 1fr} .infra,.cold,.contact-wrap{grid-template-columns:1fr} .flow-row{grid-template-columns:repeat(2,1fr);gap:24px} .why{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.brand{min-width:auto}.brand-logo{height:58px;max-width:250px}.top{display:none} .container{width:min(100% - 26px,1180px)} .hero,.hero .container{min-height:auto} .hero-copy{padding:58px 0 90px} .services,.why,.grid2{grid-template-columns:1fr} .gallery,.coldpics{grid-template-columns:1fr} .gallery img,.coldpics img{height:280px} .flow-row{grid-template-columns:1fr 1fr} section{padding:64px 0} footer .container{flex-direction:column;align-items:flex-start}}
+</style>
+<!-- Photography: high-resolution editorial stock imagery from Pexels; logo supplied by INBOND. -->
+</head>
+<body>
+<div class="top"><div class="container"><span>+58 414 366 8664</span><span>info@inbondgroup.com</span></div></div>
+<header><div class="container nav"><a class="brand" href="#inicio" aria-label="INBOND"><img class="brand-logo" src="images/logo-white.png" alt="INBOND Cargo Logistics Solutions"></a><nav><a href="#inicio">INICIO</a><a href="#servicios">SERVICIOS</a><a href="#infraestructura">INFRAESTRUCTURA</a><a href="#nosotros">NOSOTROS</a><a href="#faq">PREGUNTAS FRECUENTES</a><a href="#contacto">CONTACTO</a></nav></div></header>
+
+<main>
+<section class="hero" id="inicio"><div class="container"><div class="hero-copy">
+<div class="kicker">OPERADOR LOGÍSTICO INTEGRAL · MÁS DE 25 AÑOS DE EXPERIENCIA</div>
+<h1>LOGÍSTICA QUE<br><span>IMPULSA SU NEGOCIO</span></h1>
+<p>INBOND es un operador logístico integral B2B que coordina soluciones de comercio internacional, importación, almacenamiento, fulfillment, cadena de frío y distribución nacional para empresas.</p>
+<div class="actions"><a class="btn primary" href="#contacto">SOLICITAR COTIZACIÓN</a><a class="btn outline" href="#servicios">CONOCER SERVICIOS</a></div>
+</div></div></section>
+
+<div class="stats"><div class="container"><div class="stats-box">
+<div class="stat"><b>+25</b><span>AÑOS DE EXPERIENCIA</span></div><div class="stat"><b>878 m²</b><span>CAPACIDAD COMBINADA</span></div><div class="stat"><b>2</b><span>CENTROS OPERATIVOS</span></div><div class="stat"><b>3</b><span>CÁMARAS DE CONGELACIÓN</span></div><div class="stat"><b>B2B</b><span>OPERADOR LOGÍSTICO INTEGRAL</span></div>
+</div></div></div>
+
+<section id="servicios"><div class="container"><div class="head"><small>NUESTROS SERVICIOS</small><h2>Soluciones logísticas para empresas</h2><p>Coordinamos distintas etapas de la cadena de suministro bajo una sola operación.</p></div>
+<div class="services">
+<div class="service"><img src="https://images.pexels.com/photos/30630832/pexels-photo-30630832.jpeg?auto=compress&cs=tinysrgb&w=1800"><div><h3>LOGÍSTICA INTERNACIONAL</h3><p>Coordinación de carga marítima y aérea desde diferentes orígenes.</p></div></div>
+<div class="service"><img src="https://images.pexels.com/photos/2226458/pexels-photo-2226458.jpeg?auto=compress&cs=tinysrgb&w=1800"><div><h3>IMPORTACIÓN Y NACIONALIZACIÓN</h3><p>Gestión de trámites, permisos y coordinación aduanal.</p></div></div>
+<div class="service"><img src="images/embedded-3.jpg"><div><h3>ALMACENAMIENTO</h3><p>Recepción, inventario, almacenamiento, preparación y despacho.</p></div></div>
+<div class="service"><img src="images/embedded-4.jpg"><div><h3>CADENA DE FRÍO</h3><p>Operación especializada para productos refrigerados y congelados.</p></div></div>
+<div class="service"><img src="https://images.pexels.com/photos/2199293/pexels-photo-2199293.jpeg?auto=compress&cs=tinysrgb&w=1800"><div><h3>DISTRIBUCIÓN NACIONAL</h3><p>Distribución empresarial con flota propia y aliados estratégicos.</p></div></div>
+<div class="service"><img src="https://images.pexels.com/photos/4487361/pexels-photo-4487361.jpeg?auto=compress&cs=tinysrgb&w=1800"><div><h3>FULFILLMENT</h3><p>Preparación de pedidos, reempaque, etiquetado y despacho.</p></div></div>
+</div></div></section>
+
+<section class="band" id="infraestructura"><div class="container infra">
+<div><div class="kicker">INFRAESTRUCTURA REAL</div><h2>Capacidad operativa que respalda su negocio</h2><p>La infraestructura de INBOND integra almacenamiento general, cadena de frío, manejo de carga, fulfillment y distribución para operaciones empresariales.</p><div class="actions"><a class="btn primary" href="#contacto">HABLAR CON INBOND</a></div></div>
+<div class="gallery"><img src="https://images.pexels.com/photos/11432049/pexels-photo-11432049.jpeg?auto=compress&cs=tinysrgb&w=2200" alt="Centro logístico y almacenamiento INBOND" loading="lazy"><img src="https://images.pexels.com/photos/29786116/pexels-photo-29786116.jpeg?auto=compress&cs=tinysrgb&w=2200" alt="Operación de carga y distribución INBOND" loading="lazy"></div>
+</div></section>
+
+<section><div class="container cold">
+<div class="coldpics coldpics-single"><img src="images/embedded-5.webp" alt="Cámara industrial de congelación INBOND" loading="lazy"></div>
+<div><div class="kicker">CADENA DE FRÍO</div><h2>Control y capacidad para productos sensibles</h2><p>Contamos con 3 cámaras de congelación para productos refrigerados y congelados, con rangos operativos de 0° a -18°C, integradas a nuestra operación logística, almacenamiento y distribución.</p></div>
+</div></section>
+
+<section class="flow"><div class="container"><div class="head"><small style="color:#8cb3ff">OPERADOR LOGÍSTICO INTEGRAL</small><h2>Así coordinamos su operación</h2><p>Como operador logístico integral, coordinamos bajo un solo punto de contacto las principales etapas de la cadena de suministro de nuestros clientes.</p></div>
+<div class="flow-row">
+<div class="step"><i>🏭</i><b>PROVEEDOR</b><span>Origen</span></div><div class="step"><i>🌐</i><b>RECEPCIÓN</b><span>Internacional</span></div><div class="step"><i>📋</i><b>NACIONALIZACIÓN</b><span>Trámites</span></div><div class="step"><i>📦</i><b>ALMACENAMIENTO</b><span>Inventario</span></div><div class="step"><i>❄️</i><b>CADENA DE FRÍO</b><span>Especializada</span></div><div class="step"><i>🚚</i><b>DISTRIBUCIÓN</b><span>Nacional</span></div><div class="step"><i>🏢</i><b>CLIENTE</b><span>Entrega</span></div>
+</div></div></section>
+
+<section id="nosotros"><div class="container"><div class="head"><small>POR QUÉ INBOND</small><h2>Un aliado para operaciones empresariales</h2></div><div class="why">
+<div><b>EXPERIENCIA</b><span>Más de 25 años desarrollando y coordinando operaciones.</span></div>
+<div><b>INFRAESTRUCTURA</b><span>Almacenamiento general y espacios especializados de cadena de frío.</span></div>
+<div><b>OPERADOR LOGÍSTICO INTEGRAL</b><span>Coordinación centralizada de distintas etapas de su cadena de suministro.</span></div>
+<div><b>SOLUCIONES A MEDIDA</b><span>Operaciones B2B adaptadas al tipo de carga, volumen y destino.</span></div>
+</div></div></section>
+
+
+<section id="faq">
+  <div class="container">
+    <div class="head">
+      <small>PREGUNTAS FRECUENTES</small>
+      <h2>Respuestas claras para su operación</h2>
+      <p>Información general sobre los servicios y capacidades logísticas de INBOND.</p>
+    </div>
+
+    <div class="faq-wrap">
+      <div class="faq-item open">
+        <button class="faq-q" type="button">
+          ¿Qué servicios ofrece INBOND?
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 5v14M5 12h14"/></svg>
+        </button>
+        <div class="faq-a">INBOND ofrece logística internacional, importación y nacionalización, almacenamiento, fulfillment, cadena de frío y distribución nacional para empresas.</div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button">
+          ¿INBOND trabaja como operador logístico integral?
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 5v14M5 12h14"/></svg>
+        </button>
+        <div class="faq-a">Sí. Coordinamos distintas etapas de la cadena de suministro bajo un solo punto de contacto, adaptando la operación al tipo de carga, volumen y requerimientos de cada empresa.</div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button">
+          ¿Cuentan con cadena de frío?
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 5v14M5 12h14"/></svg>
+        </button>
+        <div class="faq-a">Sí. INBOND cuenta con 3 cámaras de congelación para el manejo de productos refrigerados y congelados, con rangos operativos de 0° a -18°C.</div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button">
+          ¿Realizan distribución nacional?
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 5v14M5 12h14"/></svg>
+        </button>
+        <div class="faq-a">Sí. Coordinamos distribución nacional mediante capacidad propia y aliados estratégicos, de acuerdo con las necesidades de cada operación.</div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button">
+          ¿Cómo puedo solicitar una cotización?
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 5v14M5 12h14"/></svg>
+        </button>
+        <div class="faq-a">Puede completar la planilla de cotización en esta página o comunicarse directamente con nuestro equipo mediante WhatsApp.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="contacto"><div class="container contact-wrap">
+<div class="contact-photo"><div class="caption"><b>Hablemos de su operación</b><span>Nuestro equipo puede ayudarle a estructurar una solución logística para su empresa.</span></div></div>
+<div class="contact-card contact"><div class="kicker">PLANILLA DE COTIZACIÓN</div><h2>Cuéntenos sobre su operación</h2><p>Complete la planilla y nuestro equipo podrá revisar los datos principales de su requerimiento.</p>
+<form id="quoteForm"><div class="grid2">
+<div><label>NOMBRE Y APELLIDO</label><input id="name" required></div><div><label>EMPRESA</label><input id="company" required></div>
+<div><label>CORREO</label><input id="email" type="email"></div><div><label>TELÉFONO</label><input id="phone"></div>
+<div class="full"><label>SERVICIO DE INTERÉS</label><select id="service"><option>Logística internacional</option><option>Importación y nacionalización</option><option>Almacenamiento</option><option>Cadena de frío</option><option>Distribución nacional</option><option>Fulfillment</option><option>Otro</option></select></div><div><label>ORIGEN</label><input id="origin" placeholder="Ej. Miami, USA"></div><div><label>DESTINO</label><input id="destination" placeholder="Ej. Caracas, Venezuela"></div>
+<div class="full"><label>DESCRIBA SU OPERACIÓN</label><textarea id="message" placeholder="Tipo de carga, volumen estimado, frecuencia y cualquier requerimiento especial."></textarea></div>
+<div class="full"><button class="btn primary" type="submit">ENVIAR POR WHATSAPP</button></div>
+</div></form></div>
+</div></section>
+</main>
+
+<footer><div class="container"><div>© 2026 Grupo INBOND. Todos los derechos reservados.</div><div>Operador Logístico B2B · Caracas, Venezuela · info@inbondgroup.com</div></div></footer>
+<a class="whatsapp" href="https://wa.me/584143668664?text=Hola%2C%20me%20interesa%20conocer%20sus%20servicios%20log%C3%ADsticos" target="_blank" aria-label="Contactar por WhatsApp" title="Hable con un asesor">
+<svg viewBox="0 0 24 24" width="25" height="25" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+<path d="M20.5 11.6a8.5 8.5 0 0 1-12.6 7.45L3.5 20.5l1.45-4.25A8.5 8.5 0 1 1 20.5 11.6Z"/>
+<path d="M8.1 8.05c.2-.45.4-.46.7-.47h.6c.18 0 .37.04.48.35.12.3.43 1.05.47 1.13.04.08.07.18.01.29-.05.11-.08.18-.16.28-.08.1-.17.22-.24.3-.08.08-.16.17-.07.33.1.17.42.7.9 1.14.62.57 1.14.75 1.31.84.16.08.26.07.36-.04.1-.12.42-.5.54-.67.12-.17.23-.14.4-.08.16.06 1.03.49 1.2.58.18.08.3.12.34.2.04.07.04.43-.1.84-.14.41-.82.78-1.13.83-.29.05-.66.08-1.07-.05-.25-.08-.58-.19-1-.37-.44-.18-1.93-.72-3.28-1.95-.37-.34-.78-.75-1.1-1.23-.32-.49-.34-.9-.3-1.16.03-.25.19-.59.35-.82Z"/>
+</svg></a>
+<script>
+document.querySelectorAll('.faq-q').forEach(btn=>btn.addEventListener('click',()=>btn.parentElement.classList.toggle('open')));
+document.getElementById('quoteForm').addEventListener('submit',function(e){
+e.preventDefault();
+const n=document.getElementById('name').value,c=document.getElementById('company').value,em=document.getElementById('email').value,p=document.getElementById('phone').value,s=document.getElementById('service').value,o=document.getElementById('origin').value,d=document.getElementById('destination').value,m=document.getElementById('message').value;
+const t=`Solicitud de cotización INBOND\nNombre: ${n}\nEmpresa: ${c}\nServicio: ${s}\nOrigen: ${o}\nDestino: ${d}\nCorreo: ${em}\nTeléfono: ${p}\nOperación: ${m}`;
+window.open('https://wa.me/584143668664?text='+encodeURIComponent(t),'_blank');
+});
+</script>
+</body></html>
